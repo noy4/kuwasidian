@@ -28,6 +28,9 @@ googleapis
 
 ---
 
+image
+[antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax)
+
 [x18n-dev/x18n](https://github.com/x18n-dev/x18n)
 [antfu/pulls.review](https://github.com/antfu/pulls.review)
 

@@ -11,6 +11,7 @@
 [framework]
 [fuma-nama/fumapress](https://github.com/fuma-nama/fumapress)
 [fuma-nama/fumadocs](https://github.com/fuma-nama/fumadocs)
+[fuma-nama/vuesho](https://github.com/fuma-nama/vuesho)
 
 [vuejs/vitepress](https://github.com/vuejs/vitepress)
 [unjs/undocs](https://github.com/unjs/undocs)
