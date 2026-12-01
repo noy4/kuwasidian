@@ -4,13 +4,8 @@
 
 
 
-
-
-
-
----
-
 [Vimpo · Download, transcribe and clip videos on your Mac](https://vimpo.app/)
+
 
 
 Korean
