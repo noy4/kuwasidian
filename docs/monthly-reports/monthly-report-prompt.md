@@ -28,7 +28,7 @@
 
 **サムネタイル**:
 <div class="thumbnail-tiles">
-  <a href="https://www.youtube.com/watch?v=0UC1vvHprq8" target="_blank" rel="noopener noreferrer">
+  <a href="https://www.youtube.com/watch?v=0UC1vvHprq8" target="_blank" rel="noreferrer">
     <img src="https://img.youtube.com/vi/0UC1vvHprq8/mqdefault.jpg">
     <span class="video-title">15 in 1 AI VIDEO Generator : Let's CREATE YOUR Own Cinematic AI MOVIE - YouTube</span>
   </a>

@@ -1,5 +1,10 @@
 
 
+[【月間6億ダウンロードOSS作者】Vitest作者 Anthony Fuの軌跡 | Vue/Vite/Nuxtコアチーム - YouTube](https://www.youtube.com/watch?v=ZqI7j1DrerY)
+
+[高校も病院もない日本最南端の島。それでも440人が暮らせる理由 - YouTube](https://www.youtube.com/watch?v=15Z3bgQjUkA)
+[船も岸に着けない絶海の岩の島・南大東島。どうして1,200人も暮らせるのか？ - YouTube](https://www.youtube.com/watch?v=CHgUrMMZoME)
+
 design token
 geo cli
 

@@ -1,5 +1,6 @@
 
-
+- antfu documentary [Xユーザーの市川 達大@TECH WORLDさん: 「【動画更新】 今回はVueFesJapan2026関連コンテンツとして、Vitest作者アンソニー @antfu7 のドキュメンタリーを作成させていただきました。 Anthony Fu ・オープンソース開発者／デザインエンジニア ・Vue、Nuxt、Viteのコアチームメンバー ・Vitest、Slidev、VueUse、UnoCSSなどの作者 ・Vite https://t.co/rsgroycPTW」 / X](https://x.com/tech_world18/status/2122195354372513980)
+- pr-graph [Xユーザーのじょーしさん: 「社内でも激推ししているのですが、PR同士の関係を可視化できてとても良いので、ブログも書いてみました GitHubにそのまま取り込まれた方が良いと思うくらいですww AI時代のPR管理画面 gh pr-graph を激推ししている - ともにかける https://t.co/9bbuijvERq」 / X](https://x.com/paper2parasol/status/2090977380731138125)
 - android skyline [XユーザーのMaki@Sunwood AI Labs.さん: 「PLATEAU AWARD2026提出完了した！ 添付したデモ動画はこちら！！ ーーー 「Android Skyline｜名古屋2050 — 隣人は、アンドロイド。」 国土交通省 Project PLATEAU の名古屋市3D都市モデルと OpenStreetMap の道路網を 都市運営シミュレーションゲーム「Cities: Skylines」へ取り込み、 https://t.co/A9ANJ8HLY7」 / X](https://x.com/hAru_mAki_ch/status/2123794430176145515)
 
 video
