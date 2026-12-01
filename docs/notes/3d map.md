@@ -23,6 +23,12 @@ x 虐殺数ツアー
 
 
 
+interactive
+[Sliding Shores — Interactive Sea Level Rise Simulator (Drain Oceans, Flood Earth)](https://slidingshores.com/) — EOX, **ETOPO 2022**, **GHS-POP 2025**
+- EOX IT Services GmbH (tiles.maps.eox.at, in Austria) and elevation data from our own tile server.
+[Sea Level Rise Map: What If All the Ice Melted? | RealSize.World](https://realsize.world/en/sea-level-map)
+
+[RealSize.World: True Country Sizes and Map Projections](https://realsize.world/en)
 
 
 [mapcn - Beautiful maps made simple](https://www.mapcn.dev/)

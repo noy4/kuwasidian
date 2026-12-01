@@ -18,6 +18,14 @@
 
 ---
 
+computer use
+[trycua/cua](https://github.com/trycua/cua)
+
+[openai/plugins](https://github.com/openai/plugins)
+- [plugins/plugins/build-web-data-visualization/skills/geospatial-and-cartographic-visualization/SKILL.md at main · openai/plugins](https://github.com/openai/plugins/blob/main/plugins/build-web-data-visualization/skills/geospatial-and-cartographic-visualization/SKILL.md)
+- [plugins/plugins/build-web-data-visualization/skills/scrollytelling-and-parallax-data-visualization/SKILL.md at main · openai/plugins](https://github.com/openai/plugins/blob/main/plugins/build-web-data-visualization/skills/scrollytelling-and-parallax-data-visualization/SKILL.md)
+
+
 design
 [nexu-io/open-design](https://github.com/nexu-io/open-design)
 

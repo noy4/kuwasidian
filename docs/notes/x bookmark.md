@@ -1,5 +1,7 @@
 
 
+- android skyline [XユーザーのMaki@Sunwood AI Labs.さん: 「PLATEAU AWARD2026提出完了した！ 添付したデモ動画はこちら！！ ーーー 「Android Skyline｜名古屋2050 — 隣人は、アンドロイド。」 国土交通省 Project PLATEAU の名古屋市3D都市モデルと OpenStreetMap の道路網を 都市運営シミュレーションゲーム「Cities: Skylines」へ取り込み、 https://t.co/A9ANJ8HLY7」 / X](https://x.com/hAru_mAki_ch/status/2123794430176145515)
+
 video
 - 海外ドラマ紹介動画 [XユーザーのMaki@Sunwood AI Labs.さん: 「私も、海外ドラマの紹介動画を Opus 5.5に作らせてみた！！ プロンプトも貼っておきます！ https://t.co/FI4GUn3jsb」 / X](https://x.com/hAru_mAki_ch/status/2103789217147240824)
 - f1 pv [XユーザーのMaki@Sunwood AI Labs.さん: 「参考にさせてもらって、Opus5.5で作ってみた！！ めっちゃカッコいいCADのF1モデルのPVできたぞ！！ https://t.co/rImqoEdYse」 / X](https://x.com/hAru_mAki_ch/status/2103757205795463577)

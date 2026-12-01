@@ -10,3 +10,10 @@ https://dribbble.com/
 
 
 [Cosmos](https://www.cosmos.so/)
+
+
+design.md
+[getdesign.md — DESIGN.md collection for AI coding agents](https://getdesign.md/)
+[Video Templates — 89 editable launch videos for $29 | getdesign.md](https://getdesign.md/video-studio)
+
+[Design system extractor for any website · getdesign](https://www.getdesign.app/)

@@ -22,4 +22,11 @@
 不動産会社
 
 
+[sea drain]
+player
+storypanel
+terrain color
+
+openbot
+realsizeworld
 
