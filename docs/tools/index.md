@@ -1,6 +1,6 @@
 ---
 title: Tools
-description: 自分が使っているツールの整理
+description: 使っているツール
 lastUpdated: false
 ---
 
