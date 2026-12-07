@@ -1,9 +1,63 @@
 
 
+local project dashboard
+
+projects
+his: /Users/noy/repos/project/his
+docserve: /Users/noy/repos/project/docserve
+learn: /Users/noy/repos/project/learn
+signaling-bomber: /Users/noy/repos/project/signaling-bomber
+
+documents
+Reports: /Users/noy/repos/research/reports
+Canvas template: /Users/noy/repos/research/reports/infinite-canvas-research.html
+
+
+sigbom
+canvas report
+
+[noy4/signaling-bomber](https://github.com/noy4/signaling-bomber)
+[Signaling Bomber Contract](https://noy4.github.io/signaling-bomber/)
+
+log explain
+mousbot published apps
+install on this computer
+seismic
+What's new
+
+## Your apps have a home
+
+The apps your bots build now live in “Published apps”, under “On this computer”. Save any page a bot makes as an app, open it in its own window and install it on your computer.
+
+spec spec
+orca
+openbot
+
+[Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか](https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1)
+violetmonkey
+
+[violentmonkey のyoutubeフィルタリングツール用資料 - YouTube](https://www.youtube.com/watch?v=J4koSw8MdUI)
+[怒りのループからの脱出：構造を映し出す鏡としてのAI - YouTube](https://www.youtube.com/watch?v=bwnFN40e9Bw)
+
+[[user scripts]]
+
+[中田敦彦さんにずっと気になってた聞きにくいこと聞いたら、意外な答えが返ってきました。 - YouTube](https://www.youtube.com/watch?v=e_dPjIBtRa4)
+
+feature spec map html
+user story mapping
+astro drive dev
+
+player
+terrain color
+storypanel
+realsizeworld
+
 [【月間6億ダウンロードOSS作者】Vitest作者 Anthony Fuの軌跡 | Vue/Vite/Nuxtコアチーム - YouTube](https://www.youtube.com/watch?v=ZqI7j1DrerY)
 
 [高校も病院もない日本最南端の島。それでも440人が暮らせる理由 - YouTube](https://www.youtube.com/watch?v=15Z3bgQjUkA)
 [船も岸に着けない絶海の岩の島・南大東島。どうして1,200人も暮らせるのか？ - YouTube](https://www.youtube.com/watch?v=CHgUrMMZoME)
+
+## 2026/12
 
 design token
 geo cli

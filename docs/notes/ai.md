@@ -18,6 +18,12 @@
 
 ---
 
+bots
+[stablyai/orca](https://github.com/stablyai/orca)
+
+ai geteway
+model go
+
 computer use
 [trycua/cua](https://github.com/trycua/cua)
 
@@ -25,6 +31,8 @@ computer use
 - [plugins/plugins/build-web-data-visualization/skills/geospatial-and-cartographic-visualization/SKILL.md at main · openai/plugins](https://github.com/openai/plugins/blob/main/plugins/build-web-data-visualization/skills/geospatial-and-cartographic-visualization/SKILL.md)
 - [plugins/plugins/build-web-data-visualization/skills/scrollytelling-and-parallax-data-visualization/SKILL.md at main · openai/plugins](https://github.com/openai/plugins/blob/main/plugins/build-web-data-visualization/skills/scrollytelling-and-parallax-data-visualization/SKILL.md)
 
+skills curation
+[google-gemini/demolab](https://github.com/google-gemini/demolab)
 
 design
 [nexu-io/open-design](https://github.com/nexu-io/open-design)
@@ -161,6 +169,8 @@ pi
 voice dictation
 [Wispr Flow | Effortless Voice Dictation](https://wisprflow.ai/)
 [Aqua Voice - Fast and Accurate Voice Dictation for Mac and Windows](https://aquavoice.com/)
+[Aqua Voice vs the Alternatives: Every Dictation App Compared](https://aquavoice.com/vs)
+
 
 [Forging a Workflow: Agentic Engineering in Practice | Martin Gratzer](https://mgratzer.com/posts/forging-a-workflow/)
 [badlogic/sitegeist](https://github.com/badlogic/sitegeist)

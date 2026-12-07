@@ -23,10 +23,16 @@
 
 
 [sea drain]
-player
-storypanel
-terrain color
 
-openbot
-realsizeworld
+gis desktop
+chrome ext
+mini vscode
+
+
+geolibre report
+geolibre gallery
+
+
+kuwasidian tools
+update quest
 

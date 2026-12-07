@@ -28,6 +28,13 @@ googleapis
 
 ---
 
+menubar manager
+[thaw-app/Thaw](https://github.com/thaw-app/Thaw)
+[jordanbaird/Ice](https://github.com/jordanbaird/Ice?utm_source=openbot)
+
+ui-sdk
+[vercel-labs/ui](https://github.com/vercel-labs/ui)
+
 image
 [antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax)
 

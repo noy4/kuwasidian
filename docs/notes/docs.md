@@ -23,3 +23,8 @@ examples
 [Getting Started | Vite](https://vite.dev/guide/)
 [Install/Update Wrangler · Cloudflare Workers docs](https://developers.cloudflare.com/workers/wrangler/install-and-update/)
 [Why Astro? | Docs](https://docs.astro.build/en/concepts/why-astro/)
+
+
+---
+
+[Canvas - arc42](https://arc42.org/canvas/?utm_source=openbot)
