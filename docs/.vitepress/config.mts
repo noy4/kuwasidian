@@ -34,7 +34,8 @@ export default withMermaid(defineConfig({
   titleTemplate: false,
   description: siteDescription,
   head: [
-    ['link', { rel: 'icon', type: 'image/png', href: `${siteBase}${siteImage}` }],
+    ['link', { rel: 'icon', href: `${siteBase}favicon.ico`, sizes: 'any' }],
+    ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: `${siteBase}apple-touch-icon.png` }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:image', content: `${siteUrl}${siteImage}` }],
     ['meta', { property: 'og:url', content: siteUrl }],
