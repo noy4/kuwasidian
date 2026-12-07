@@ -209,7 +209,7 @@ function sidebar(): DefaultTheme.Sidebar {
       collapsed: true,
       items: [
         { text: '📄 ブログ', link: '/blog/' },
-        { text: '🧰 Tools', link: '/tools/' },
+        { text: '🔧 Tools', link: '/tools/' },
         { text: '🌏 Earth', link: '/earth/' },
         {
           text: '👤 自分',

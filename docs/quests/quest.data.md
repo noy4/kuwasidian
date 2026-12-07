@@ -56,6 +56,10 @@
 
 クリア済 {dateHeader: cleared}
 ---
+- 🔧 パンドラの道具箱; 使っているツールを公開; [Kuwasidian Tools](http:///kuwasidian.com/tools/) の公開; cleared: 2026/12/07
+- 💣 シグナリング・ボンバー; Webフロントエンド開発において、フレームワーク間でステート管理を同じ形で書く取り決めを制定; [Signaling Bomber Contract](https://noy4.github.io/signaling-bomber/) の公開; cleared: 2026/12/07
+- 🌊 日本の水抜いてみた; 日本の周りの海の水を抜くサイトの作成; [Sea Drain](https://noy4.github.io/learn/sea-drain/); cleared: 2026/12/02
+- 🍗 原木の生ハム; 生ハムの原木の購入; Amazonで生ハムの原木を購入。前足、18,000円。; cleared: 2026/11/11
 - 🕘 電子の轍; ブラウザ履歴を集約・可視化するローカルアプリの作成; [his](https://noy4.github.io/his/)。デスクトップアプリとしてリリース。ブラウザ履歴を集約・可視化できるようにする; cleared: 2026/10/31
 - 🖼️ 展観セヨ; AI製HTMLのフォルダをライブギャラリー化する; [docserve](https://noy4.github.io/docserve/)。macOSアプリ・CLI・VS Code拡張をリリース（npm公開・Marketplace掲載）。HTML群を一覧表示し、変更をライブリロード; cleared: 2026/09/30
 - 🪩 弾ける銀玉; パチンコをする; 総収支-166,000円; cleared: 2026/08/23

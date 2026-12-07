@@ -26,39 +26,34 @@ function iconSrc(icon?: string) {
 
 <template>
   <div class="grid grid-cols-[repeat(auto-fill,minmax(220px,1fr))] gap-2">
-    <div
+    <component
+      :is="work.url ? 'a' : 'div'"
       v-for="work in works"
       :key="work.title"
-      class="works-card group"
+      :href="work.url || undefined"
+      :target="work.url ? '_blank' : undefined"
+      :rel="work.url ? 'noreferrer' : undefined"
+      class="works-card group no-icon"
       :title="work.description"
     >
       <img
         v-if="isImageIcon(work.icon)"
         :src="iconSrc(work.icon)"
-        :alt="work.title"
+        alt=""
         class="w-14 h-14 rounded-lg object-contain"
         loading="lazy"
       >
-      <div v-else class="text-5xl">
+      <div v-else class="works-emoji">
         {{ work.icon }}
       </div>
 
-      <div class="flex items-baseline justify-between gap-2 mt-3">
-        <a
-          v-if="work.url"
-          :href="work.url"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="font-semibold text-[var(--vp-c-text-1)] no-underline! hover:text-[var(--vp-c-brand-1)] transition-colors"
-        >
+      <div class="works-title-row mt-3">
+        <span class="works-title font-semibold">
           {{ work.title }}
-        </a>
-        <div v-else class="font-semibold">
-          {{ work.title }}
-        </div>
+        </span>
         <span
           v-if="work.released"
-          class="text-xs text-[var(--vp-c-text-2)] shrink-0 opacity-0 transition-opacity group-hover:opacity-100 group-focus-within:opacity-100"
+          class="works-released"
         >
           {{ formatReleased(work.released) }}
         </span>
@@ -67,7 +62,7 @@ function iconSrc(icon?: string) {
       <div class="text-[var(--vp-c-text-2)] text-xs mt-1">
         {{ work.objective }}
       </div>
-    </div>
+    </component>
   </div>
 </template>
 
@@ -81,9 +76,71 @@ function iconSrc(icon?: string) {
   -webkit-tap-highlight-color: transparent;
 }
 
+/* カード全体をリンクにしたので、既定のリンク色・下線を打ち消す */
+.vp-doc a.works-card {
+  display: block;
+  color: inherit;
+  font-weight: inherit;
+  text-decoration: none;
+}
+
+.vp-doc a.works-card:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+}
+
 @media (hover: hover) {
   .works-card:hover {
     border-color: var(--vp-c-brand-1);
   }
+
+  .works-card:hover .works-title {
+    color: var(--vp-c-brand-1);
+  }
+}
+
+/* 絵文字アイコンは画像（56px）と同じ枠・見た目の大きさに揃える */
+.works-emoji {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  font-size: 3.5rem;
+  line-height: 1;
+}
+
+/* 日付は行の流れから外して右端に置き、タイトルの折り返し幅を奪わないようにする */
+.works-title-row {
+  position: relative;
+}
+
+.works-released {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: auto;
+  padding-left: 6px;
+  background: var(--vp-c-bg-alt);
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--vp-c-text-2);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+}
+
+.works-card:hover .works-released,
+.works-card:focus-within .works-released {
+  opacity: 1;
+}
+
+.works-title {
+  transition: color 0.15s ease;
+}
+
+a.works-card {
+  cursor: pointer;
 }
 </style>

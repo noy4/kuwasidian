@@ -33,6 +33,4 @@ geolibre report
 geolibre gallery
 
 
-kuwasidian tools
-update quest
 

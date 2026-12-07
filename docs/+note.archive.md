@@ -1,5 +1,12 @@
 
 
+update quest
+生ハム
+drain sea
+sigbomb
+tools
+
+kuwasidian tools
 local project dashboard
 
 projects
@@ -34,7 +41,7 @@ orca
 openbot
 
 [Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか](https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1)
-violetmonkey
+violentmonkey
 
 [violentmonkey のyoutubeフィルタリングツール用資料 - YouTube](https://www.youtube.com/watch?v=J4koSw8MdUI)
 [怒りのループからの脱出：構造を映し出す鏡としてのAI - YouTube](https://www.youtube.com/watch?v=bwnFN40e9Bw)

@@ -1,2 +1,4 @@
+- Signaling Bomber Contract; Webフロントエンド開発において、フレームワーク間でステート管理を同じ形で書く取り決め;; url: https://noy4.github.io/signaling-bomber/; icon: https://noy4.github.io/signaling-bomber/favicon.svg; released: 2026/12/07
+- 日本の水抜いてみた; 日本の周りの海の水を抜くサイト;; url: https://noy4.github.io/learn/sea-drain/; icon: 🌊; released: 2026/12/02
 - his; ブラウザ履歴を集約・可視化するデスクトップアプリ; ブラウザ履歴を集約し、検索・可視化できるようにする; url: https://noy4.github.io/his/; icon: https://noy4.github.io/his/icon.png; released: 2026/10/31
 - docserve; AI製HTMLのフォルダをライブギャラリー化するローカルアプリ; macOSアプリ・CLI・VS Code拡張（npm公開・Marketplace掲載）; url: https://noy4.github.io/docserve/; icon: https://noy4.github.io/docserve/assets/favicon.svg; released: 2026/09/30
