@@ -1,4 +1,9 @@
 
+
+browser ext
+doc to canvas
+icon on doc header
+
 **Voice Control**: パソコンを声で操作、言語学習
 **Code City**: ソフト開発の建築アニメーション化
 **DeepWiki Video**: [DeepWiki](https://deepwiki.com/) の動画化、deepwiki cli
